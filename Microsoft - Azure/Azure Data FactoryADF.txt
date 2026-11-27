@@ -1,6 +1,9 @@
 ADF - 
 pipeline, datasets , triggers 
 
+
+subscription --
+storage account
 Azure storage account - container - upload 
 Azure resource
 ADF
