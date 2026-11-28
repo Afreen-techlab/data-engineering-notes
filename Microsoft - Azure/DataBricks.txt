@@ -85,5 +85,102 @@ DBFS - Access the data you need to provide the url instead of providing the url 
 everything will continue with youtube today i will finish i will take screenshot to practice databricks 
 
 
+Microsoft entra id --> manage ----> app registration ---> new registration -- name -- register
+
+client id 
+7cc0423e-51b4-4daf-aae2-be7f308d31a5
+
+
+
+object id 
+752f7414-8272-4048-b041-ed2337f2f329
+
+manage ---> certification and secerets--
+client secret ---new 
+
+
+client secret --Mh58Q~f7u~6B36DXbOHcK2OHWp2qZ3JbmgUxzc8R
+
+service principles --
+
+resource --> storage account---container -- access control -- add role ---search -- storage blob data container ---
+next ---> select members ---> add service principles 
+
+https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-use-databricks-spark
+
+dbutilis , dbutils.widgets
+
+keyvaults ---secret 
+
+create , secrets 
+
+access control--add--keyvalut addmin --- addd
+secret name - app_secret , add secret value -- save 
+
+
+databricks #secrets/createscope
+
+
+create secret scope
+dbutilis.secret.list(scope="")
+dbutils.secrets.get(scope=""
+
+inferschema() decide best possible schema
+
+df_sales = spark.read.format('csv')\.option('header', 'true')\.option('inferSchema', 'true')\.load('dbfs:/FileStore/tables/sales.csv')
+display(df_sales)
+ ---getting error 
+
+with column
+delta lake 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
