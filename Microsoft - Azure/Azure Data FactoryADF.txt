@@ -6,4 +6,133 @@ subscription --
 storage account
 Azure storage account - container - upload 
 Azure resource
-ADF
+ADF 
+
+Azure storage 
+
+data set -- reference point to the location 
+linked service represents connection string for data storage.
+
+Triggers
+-- to define when the pipeline to execute 
+tutoriall - 03 
+1. created azure storage - container - upload -- data.txt -- input as folder -- upload 
+2. create data factory 
+created linked service inside manage 
+
+3. create data set 
+
+add  azure blob storage -> binary -> name and select the linked service then browse the file from the folder and save
+input one and other time i created output when the output folder not in created in container
+then created pipeline added the copy function and source and sink folder dataset then validate and debug the data in source will copy to sink.
+if you go to dataset or container output folder and the file name changed 
+publish then it will be saved in azure 
+
+4. 
+ADataffactory documentation
+
+5. pipeline documentation
+
+type of activities
+
+6. Linked Services and datasets in ADF
+Linked services -- connection string 
+datasets - reference the data, use your activities as input or output
+
+
+7. Types of triggers
+Schedule trigger
+Tumbling Window Trigger
+Event based Trigger
+
+
+8, Schedule trigger
+pipeline / trigger 
+add trigger ->  type - schedule -- recurrence -- every 1  day 
+hours 10
+
+types of trigger 
+where the trigger is present make the pipeline to run they are many to many relations
+
+how to configure the trigger to pipeline  add trigger 
+
+1. schedule trigger,
+
+publish will saved then the trigger will work on pipeline
+
+9,10. Tumbling trigger in azure data factory , tumbling window trigger dependency in ADF
+window start time and window end time we can schedule for previous date also
+reoccurrence, delay 
+add dependencies  --> 
+
+HourlylogsPipeline--->
+process logs for every hour and load data in to SQL 
+
+HourlyDataPRocessPipeline ---> take logs hourly data + cust data and it will do some transformation.
+
+make sure 1 trigger execute successfully then other will execute
+
+Add trigger --> HourlyLogsTrigger ---> tumbling window --recurrence -- 1hour ---start dte --end --on date
+
+advanced-- activated -- on --> ok
+
+HourlyDataPRocessPipeline ---> tumbling window -- same date as above one once above is success then execute --->advanced ---> add dependencies ---> trigger abive name ---> offset
+
+need to understand about the dependencies 
+self dependency trigger ---before running the trigger before trigger got successfully or not to verify 
+
+11.event based trigger
+
+
+storage account --> container - data factory -->
+add trigger --> event ---> container name --> blob path begin with (input)  and ends with(.txt) > blob created and blob deleted, ignore - yes and activated - yes -create 
+Azure event grid 
+foldername or folder file 
+
+in pipl --parameters 
+new --> source path and source file value edit trigger @triggerBody().filePath, @triggerBody().fileName
+12. integration runtime in ADF
+
+Data flow - 
+data movement - 
+activity dispatch -- 
+SSIS package execution -- 
+
+Linked service -- activity 
+
+next to linked service we have integration runtime 
+
+in dataset after selecting in 2nd tab we have connection string  edit linked service created one you will see the mandatory field connect via integration runtime 
+
+Type of Integartion Runtimes
+
+1. Azure
+2. Self hosted
+3. Azure SSIS
+
+
+
+IR are in managed -- linked services 
+type of Integrtaion 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
