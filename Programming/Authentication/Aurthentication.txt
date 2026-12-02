@@ -4,3 +4,49 @@ Lesson 3 - done
 lesson 4 - pending 
 
 for all above the theory is done practical is pending yet  
+
+Part b - lesson 3
+
+
+Microsoft entra id --> manage ----> app registration ---> new registration -- name -- register
+
+client id 
+7cc0423e-51b4-4daf-aae2-be7f308d31a5
+
+
+
+object id 
+752f7414-8272-4048-b041-ed2337f2f329
+
+manage ---> certification and secerets--
+client secret ---new 
+
+
+client secret --Mh58Q~f7u~6B36DXbOHcK2OHWp2qZ3JbmgUxzc8R
+
+Display name
+EntraDemo-Job
+Application (client) ID
+4b471d74-8307-4d4d-b8ff-88a41b3d86fa
+Object ID
+7a943411-0315-46d3-88fd-54b0f75e6277
+Directory (tenant) ID
+889ef951-c0a1-41c1-9e97-13eec376b38a
+Supported account types
+My organization only
+Client credentials
+Add a certificate or secret
+Redirect URIs
+Add a Redirect URI
+Application ID URI
+Add an Application ID URI
+Managed application in local directoryc
+EntraDemo-Job
+State
+Activated
+
+
+> certificates and secrets 
+
+client secrets value ---2IU8Q~fdwzxPxkY7FzUG-jHY9Mn89muDv..mVbRC
+
