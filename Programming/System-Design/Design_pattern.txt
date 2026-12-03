@@ -1,0 +1,9 @@
+patterns learning
+1.unit work + repository 
+2. strategy
+3.factory
+4.Singleton
+5.observer
+6.decorator
+
+Today : architecture studied with handson practice
