@@ -7,3 +7,5 @@ patterns learning
 6.decorator
 
 Today : architecture studied with handson practice
+
+other design pattern practice
