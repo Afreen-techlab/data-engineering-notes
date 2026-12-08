@@ -1,0 +1,8 @@
+Practice 01 
+
+practice on the skills 
+
+API gateway (YARP/OCELOT), SERVICE DISCOVERY
+Sync(Rest/gRPC) vs async (message queue) communication
+RabbitMQ
+
