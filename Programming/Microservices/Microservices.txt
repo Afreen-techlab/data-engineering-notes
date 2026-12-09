@@ -6,3 +6,6 @@ API gateway (YARP/OCELOT), SERVICE DISCOVERY
 Sync(Rest/gRPC) vs async (message queue) communication
 RabbitMQ
 
+
+all topics handson practice is completed
+
