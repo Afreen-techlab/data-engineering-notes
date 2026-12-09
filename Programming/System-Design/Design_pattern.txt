@@ -9,3 +9,5 @@ patterns learning
 Today : architecture studied with handson practice
 
 other design pattern practice
+
+practice on system design and handson practice is done.
