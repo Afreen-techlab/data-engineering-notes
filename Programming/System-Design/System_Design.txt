@@ -1,0 +1,98 @@
+Scalability (vertical vs horizontal), load balancers, CDN
+Database scaling: replication, sharding, read replicas; SQL vs NoSQL
+CAP theorem; caching layers; message queues
+⭐ Practice problems: URL shortener, rate limiter, notification system, e-commerce order flow, parking lot, vehicle dealership/inventory system (ties in your izmo domain)
+
+
+Sharding 
+
+Replication = Repeat (same data again and again)
+Sharding = Shards of glass (one thing broken into pieces)
+
+SQL vs NoSQL (theory)
+
+SQL stores tables with fixed columns:
+NoSQL (document) stores each item as its own JSON card:
+
+polyglot persistence
+
+CAP theorem (theory):
+
+
+CAP theorem.
+C (Consistency): everyone sees the same, latest data. ("1 Creta left," everywhere.)
+A (Availability): the system always answers, never "please wait."
+P (Partition tolerance): the system keeps working even when the network between servers breaks. 📵
+
+Caching layers (theory)
+
+Lesson 10: Message queues (theory)
+
+Save the booking ✅
+Send an email 📧
+Send an SMS 📱
+Make the invoice PDF 📄
+Tell the delivery team 🚚
+
+https://kk-10201.dev.go-preview.co/Contact/Forms/sa-salesforce-test
+
+https://om-10120.dev.go-preview.co/Contact/Forms/sa-salesforce-test
+
+
+one showroom  ---with 1 salespersom 
+---talk to 3  customers 
+5 cam e on sun ---2 left angry 
+
+1 gets sick, and the showroom closes for the day. - from lesson 1  --horizontal scaling: Instead of one big salesperson, he hires many normal salespeople. If one is busy or sick, the others keep working.
+
+Load balancer
+: receptionist at the door. Giving the work out in turns like this is called Round Robin.
+It just asks the load balancer, "where should this customer go?\\\
+
+ Primary for writing + Replicas (copies) for reading
+
+one book for reading and writing it becomes slow
+
+main book. all writes go here 
+Replicas 📄📄 = photocopies. They copy every write from the primary and handle the reads.
+
+Database replication 
+
+In real life, copying from the primary to the replicas takes a little time (milliseconds to seconds).
+During that time, the replicas have old data. This delay is called replication lag.
+
+Normal Day --- connection sucees
+AP -- no connect selling 1 product 2 person
+CP  -- connect down so contact later not selling 
+
+
+Queue MEssage 
+
+
+Restaurant	AutoHub code
+Cashier	BookingService (saves the booking, adds a message)
+Rail with slips	Queue<int> (holds booking numbers)
+Chef	SmsWorker (sends the SMS)
+
+
+Concept	Where you see it
+Fast reply	Customers got "Done!" without waiting for the SMS ⚡
+Safe if the worker is down	3 messages waited in the queue, and nothing was lost ✅
+First in, first out	101 was sent first, then 102 🚶🚶
+Idempotent	The duplicate 101 was skipped, so Ravi got only 1 SMS ✅
+
+
+PRactice 
+
+URL shortener
+
+AutoHub wants to share cars on WhatsApp and SMS. But the links are very long
+
+What it must do (only 2 jobs)
+Shorten: long URL in → short code out
+Redirect: short code in → long URL out (to open the page)
+
+Base62, a trick that uses 0-9, a-z, and A-Z (62 characters), so 1 billion fits in about 6 characters, like aB3xZ9
+It's like bigger currency notes: paying ₹2000 with ₹1 coins takes 2000 coins, but with ₹500 notes it takes only 4. Bigger "digits" → fewer of them.
+
+rate limiter
