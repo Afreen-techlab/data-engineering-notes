@@ -3,3 +3,6 @@ Time complexitiy
 1. Linked list 
 SSl 
 programming done in vs code
+
+started learning for arrays and stacks lets learn.
+

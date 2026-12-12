@@ -96,3 +96,5 @@ Base62, a trick that uses 0-9, a-z, and A-Z (62 characters), so 1 billion fits i
 It's like bigger currency notes: paying ₹2000 with ₹1 coins takes 2000 coins, but with ₹500 notes it takes only 4. Bigger "digits" → fewer of them.
 
 rate limiter
+
+practice all the handson excersice 
