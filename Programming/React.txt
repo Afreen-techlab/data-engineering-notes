@@ -1,0 +1,58 @@
+Virtual DOM, reconciliation, keys
+⭐ Hooks: useState, useEffect (dependencies, cleanup), useRef, useMemo, useCallback, useContext
+Custom hooks; controlled vs uncontrolled components
+⭐ Re-render optimisation: React.memo, memoization
+State management: Context vs Redux Toolkit vs React Query
+React Router, lazy loading, code splitting
+
+TypeScript: types vs interfaces, generics, union/intersection types, utility types (Partial, Pick, Omit)
+API calls with error and loading states, Axios interceptors (attaching JWT)
+
+npm create vite@latest library-app -- --template react-ts
+cd library-app
+npm install
+code .
+
+
+React keeps a Virtual DOM. When something changes:
+
+React draws a new sketch.
+It compares the new sketch with the old one.
+It updates only the parts that changed on the real page.
+
+       
+        {cars.map((car) => (
+          <li>{car.name} – ₹{car.price}</li>
+        ))}
+
+
+Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+React is saying "your cars have no number plates!"
+
+react-dom_client.js?v=01ea1c39:14200 Each child in a list should have a unique "key" prop.
+
+UseMemo() ----- little doubt 
+
+React.memo -- Only reprint a card if its details changed
+
+
+
+Check the render method of App. See https://react.dev/link/warning-keys for more information.
+
+
+// After
+<li key={car.id}>{car.name} – ₹{car.price}</li>
+
+no red line 
+
+ { id: 4, name: "Allu", price: 899000 },
+
+
+subtract from the current value on the whiteboard (stock) 
+
+	Page shows: undefined --Useeffect20 removed undefined 
+
+TV switch on in console every time is printing now after adding the return clearinterval stops 
+
+useRef
