@@ -56,3 +56,5 @@ subtract from the current value on the whiteboard (stock)
 TV switch on in console every time is printing now after adding the return clearinterval stops 
 
 useRef
+
+completed theory for react and hands on is pending 

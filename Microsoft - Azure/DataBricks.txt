@@ -134,6 +134,50 @@ display(df_sales)
 with column
 delta lake 
 
+data.parquet -- Deltalog/Translog
+
+
+Delta lake 
+
+%run "/DatabrckMasterclass/Tutorials" combine the both 
+
+df.write.format('delta')\.mode()
+
+Append, overwrite, error, ignore
+
+
+df.write.format('delta')\.mode('append')\.option('path','location')
+
+
+delta log , part -- crc json
+
+managed delta tables
+
+create db , table and insert and select ,drop 
+
+
+external 
+create table using delta location '', select , drop 
+
+
+delta table functionalities
+
+tombstoning
+
+data versioning 
+
+vaccum 
+
+
+delta table optimization
+
+
+incremental loading 
+
+
+auto loader 
+
+streaming query 
 
 
 
