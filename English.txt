@@ -1,0 +1,2 @@
+Verbose -- using two many word to say something 
+succinct -- short words 
