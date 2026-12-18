@@ -7,3 +7,5 @@ programming done in vs code
 started learning for arrays and stacks lets learn.
 
 understood the few concepts on dsa - 15/12
+
+practice the 5 sums and understood
