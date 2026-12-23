@@ -2,3 +2,4 @@ C Sharp programming on topics
 1. on delegate, fun , events, string and string builder 
 
 working on asp.net topics
+c# concepts done now working asp.net topics to learn and understand in details
